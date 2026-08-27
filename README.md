@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=ff0000&center=true&vCenter=true&width=700&lines=Transformando+processos+em+solu%C3%A7%C3%B5es+de+software;Desenvolvimento+ADVPL+%7C+TLPP+%7C+Protheus;APIs+REST+integradas+a+Angular+e+PO+UI;ERP%2C+automa%C3%A7%C3%A3o+e+integra%C3%A7%C3%B5es" alt="Apresentação profissional de Gabriel Gama">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=ffffff&center=true&vCenter=true&width=700&lines=Transformando+processos+em+solu%C3%A7%C3%B5es+de+software;Desenvolvimento+ADVPL+%7C+TLPP+%7C+Protheus;APIs+REST+integradas+a+Angular+e+PO+UI;ERP%2C+automa%C3%A7%C3%A3o+e+integra%C3%A7%C3%B5es" alt="Apresentação profissional de Gabriel Gama">
 </p>
 
 ---
