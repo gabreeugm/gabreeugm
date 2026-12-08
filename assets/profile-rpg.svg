@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1640" viewBox="0 0 1000 1640" role="img" aria-labelledby="title desc">
+<title id="title">Gabriel Gama — diário de aventura em TI</title>
+<desc id="desc">Perfil de Gabriel Gama apresentado como uma aventura de RPG: ficha, jornada, habilidades, inventário e missões.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#17191d"/><stop offset="1" stop-color="#090a0c"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#e8c879"/><stop offset="1" stop-color="#9f7837"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".025"/></pattern>
+  <style>
+    .title{font:700 42px Georgia,serif;fill:#f1e7d0;letter-spacing:2px}.sub{font:15px monospace;fill:#c1a76d;letter-spacing:3px}
+    .h{font:700 22px Georgia,serif;fill:#ead7a8}.body{font:16px Arial,sans-serif;fill:#d1d1ce}.muted{font:14px Arial,sans-serif;fill:#92969a}
+    .small{font:13px monospace;fill:#c5c5c0}.label{font:12px monospace;fill:#bda165;letter-spacing:1.5px}
+    .card{fill:#121417;stroke:#36383b;stroke-width:1.4}.line{stroke:#c5a45c;stroke-opacity:.5}
+  </style>
+</defs>
+<rect width="1000" height="1640" fill="url(#bg)"/><rect width="1000" height="1640" fill="url(#grid)"/>
+<path d="M0 0H1000V9H0z" fill="url(#gold)"/>
+<!-- hero -->
+<text x="58" y="70" class="sub">DIÁRIO DE AVENTURA • PERFIL DO JOGADOR</text>
+<text x="58" y="128" class="title">GABRIEL GAMA</text>
+<text x="60" y="162" class="body">Analista de TI • Desenvolvedor Protheus</text>
+<text x="60" y="193" class="muted">Mogi das Cruzes, Brasil  |  Explorando sistemas, integrações e novas ideias</text>
+<g transform="translate(815 54)">
+  <path d="M70 2 10 94h45L28 142l104-94H82l24-46z" fill="#c5a45c" opacity=".9"/>
+  <circle cx="70" cy="70" r="83" fill="none" stroke="#c5a45c" stroke-opacity=".28"/>
+</g>
+<rect x="58" y="224" width="884" height="96" rx="8" class="card"/>
+<text x="82" y="253" class="label">NÍVEL  IT • EXP DA JORNADA</text>
+<rect x="82" y="270" width="830" height="15" rx="7" fill="#292b2e"/>
+<rect x="82" y="270" width="612" height="15" rx="7" fill="url(#gold)"/>
+<text x="82" y="307" class="small">Desenvolvimento</text><text x="911" y="307" text-anchor="end" class="small">Próximo nível: novos desafios</text>
+<!-- character sheet -->
+<text x="58" y="374" class="h">01 / Ficha do personagem</text>
+<rect x="58" y="395" width="884" height="208" rx="8" class="card"/>
+<g transform="translate(88 424)">
+ <path d="M65 0 0 105h42L18 145l112-108H77l27-37z" fill="#c5a45c" opacity=".82"/>
+ <circle cx="65" cy="72" r="88" fill="none" stroke="#c5a45c" stroke-opacity=".25"/>
+</g>
+<text x="260" y="442" class="label">CLASSE</text><text x="260" y="470" class="body">Analista de TI / Construtor de soluções</text>
+<text x="260" y="512" class="label">ESPECIALIDADE</text><text x="260" y="540" class="body">TOTVS Protheus • ADVPL/TLPP • Integrações REST</text>
+<text x="260" y="578" class="muted">Missão principal: aproximar tecnologia e processo de negócio.</text>
+<!-- path -->
+<text x="58" y="658" class="h">02 / Mapa da jornada</text>
+<rect x="58" y="680" width="884" height="222" rx="8" class="card"/>
+<path d="M125 765H870" fill="none" stroke="#6d5a35" stroke-width="4"/>
+<g fill="#c5a45c" stroke="#161719" stroke-width="5">
+ <circle cx="145" cy="765" r="12"/><circle cx="320" cy="765" r="12"/><circle cx="495" cy="765" r="12"/><circle cx="670" cy="765" r="12"/><circle cx="845" cy="765" r="12"/>
+</g>
+<g text-anchor="middle">
+ <text x="145" y="725" class="label">INÍCIO</text><text x="145" y="806" class="small">Suporte e</text><text x="145" y="826" class="small">infraestrutura</text>
+ <text x="320" y="725" class="label">MISSÃO 1</text><text x="320" y="806" class="small">Protheus e</text><text x="320" y="826" class="small">ADVPL</text>
+ <text x="495" y="725" class="label">MISSÃO 2</text><text x="495" y="806" class="small">APIs e</text><text x="495" y="826" class="small">integrações</text>
+ <text x="670" y="725" class="label">MISSÃO 3</text><text x="670" y="806" class="small">Web, dados</text><text x="670" y="826" class="small">e automação</text>
+ <text x="845" y="725" class="label">PRÓXIMO MAPA</text><text x="845" y="806" class="small">Soluções cada</text><text x="845" y="826" class="small">vez melhores</text>
+</g>
+<text x="500" y="875" text-anchor="middle" class="muted">Cada problema investigado vira experiência para a próxima missão.</text>
+<!-- skill grid -->
+<text x="58" y="955" class="h">03 / Habilidades e ferramentas</text>
+<g>
+ <rect x="58" y="977" width="430" height="177" rx="8" class="card"/><rect x="512" y="977" width="430" height="177" rx="8" class="card"/>
+ <text x="82" y="1012" class="label">MAGIAS DE DESENVOLVIMENTO</text>
+ <text x="82" y="1048" class="body">ADVPL / TLPP</text><text x="455" y="1048" text-anchor="end" class="small">Protheus</text>
+ <text x="82" y="1080" class="body">APIs REST • JSON • XML</text><text x="82" y="1120" class="body">Angular • TypeScript • PO UI</text>
+ <text x="536" y="1012" class="label">KIT DE EXPLORAÇÃO</text>
+ <text x="536" y="1048" class="body">SQL Server • Git • Postman</text>
+ <text x="536" y="1080" class="body">Windows • Active Directory</text>
+ <text x="536" y="1120" class="body">Redes • Suporte • Automação</text>
+</g>
+<!-- achievements and missions -->
+<text x="58" y="1207" class="h">04 / Conquistas desbloqueadas</text>
+<rect x="58" y="1228" width="430" height="174" rx="8" class="card"/>
+<text x="82" y="1266" class="body">✦  Integração entre sistemas</text>
+<text x="82" y="1302" class="body">✦  Processos do ERP na prática</text>
+<text x="82" y="1338" class="body">✦  Código, dados e operação juntos</text>
+<text x="82" y="1374" class="body">✦  Aprendizado contínuo</text>
+<rect x="512" y="1228" width="430" height="174" rx="8" class="card"/>
+<text x="536" y="1266" class="label">DIÁRIO DE MISSÕES</text>
+<text x="536" y="1302" class="body">▸ Criar soluções úteis para o negócio</text>
+<text x="536" y="1338" class="body">▸ Aprimorar integrações e automações</text>
+<text x="536" y="1374" class="body">▸ Compartilhar projetos e aprendizados</text>
+<!-- footer -->
+<path d="M58 1450H942" class="line"/>
+<text x="500" y="1495" text-anchor="middle" class="h">A aventura continua.</text>
+<text x="500" y="1530" text-anchor="middle" class="muted">Código, café e curiosidade para a próxima missão ☕</text>
+<text x="500" y="1596" text-anchor="middle" class="label">GITHUB.COM/GABREEUGM  •  LINKEDIN.COM/IN/GABRIELVGAMA</text>
+</svg>
