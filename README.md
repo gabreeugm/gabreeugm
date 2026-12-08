@@ -1,66 +1,39 @@
-<!-- Perfil profissional de Gabriel Gama -->
+<div align="center">
+  <img src="assets/profile-rpg.svg" alt="Perfil de Gabriel Gama em estilo RPG, com ficha, mapa da jornada, habilidades, conquistas e missões" width="100%">
+</div>
 
 <p align="center">
-  <img src="banner.png" alt="Banner de Gabriel Gama" width="100%">
-</p>
-
-<h1 align="center">Olá, eu sou o Gabriel Gama 👋</h1>
-
-<p align="center">
-  <strong>Analista de TI | TOTVS Protheus | ADVPL/TLPP | Integrações e APIs</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gabrielvgama/">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:gabrielvictorgama@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=flat&logo=gmail&logoColor=white" alt="E-mail">
-  </a>
+  <a href="https://github.com/gabreeugm"><img src="https://img.shields.io/badge/GitHub-gabreeugm-181717?style=flat&logo=github" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/gabrielvgama/"><img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Gama-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"></a>
+  <a href="mailto:gabrielvictorgama@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-EA4335?style=flat&logo=gmail" alt="E-mail"></a>
 </p>
 
 ---
 
-## Sobre mim
+## Sobre o personagem
 
-Atuo com desenvolvimento e sustentação de sistemas, principalmente no **TOTVS Protheus**. Meu trabalho envolve entender a necessidade do negócio, investigar o comportamento do ERP e construir soluções que funcionem no processo real — de uma rotina em ADVPL a uma integração REST.
+Sou Analista de TI e trabalho principalmente com desenvolvimento e sustentação do **TOTVS Protheus**. Gosto de entender o processo por trás do problema e construir soluções que conectem ERP, integrações e aplicações usadas no dia a dia.
 
-Também participo de atividades de infraestrutura e suporte, o que me ajuda a enxergar os sistemas de ponta a ponta: aplicação, dados, integrações e ambiente.
+Minha jornada também passa por infraestrutura e suporte, áreas que me ajudam a olhar para os sistemas de ponta a ponta.
 
-- Desenvolvimento de rotinas, relatórios, automações e integrações em **ADVPL/TLPP**
-- APIs REST e aplicações web com **Angular, TypeScript e PO UI**
-- Consultas e análise de dados em **Microsoft SQL Server**
-- Integrações com sistemas como **WMS e MES**, usando JSON e XML
-- Atuação em processos de estoque, PCP, produção, compras, faturamento e fiscal
-- Experiência prática com Git, Postman, redes, Windows e Active Directory
-- 📍 São Paulo, Brasil
+### Inventário técnico
 
-## Tecnologias
+- **ERP:** TOTVS Protheus, ADVPL e TLPP
+- **Integrações:** APIs REST, JSON, XML, WMS e MES
+- **Web:** Angular, TypeScript e PO UI
+- **Dados e ferramentas:** Microsoft SQL Server, Git e Postman
+- **Infraestrutura:** Windows, Active Directory, redes e suporte
 
-**ERP e desenvolvimento:** TOTVS Protheus · ADVPL · TLPP · REST · JSON · XML  
-**Web:** Angular · TypeScript · PO UI · HTML · CSS  
-**Dados e ferramentas:** Microsoft SQL Server · Python · Git · GitHub · Postman  
-**Infraestrutura:** Windows · Active Directory · Redes
+### Projetos públicos
 
-## Projetos
+- [Calculadora Web](https://github.com/gabreeugm/CalculadoraWeb)
+- [Gerador de Senhas](https://github.com/gabreeugm/GeradorDeSenha)
+- [Landing Page](https://github.com/gabreeugm/LandingPage)
 
-| Projeto | Sobre |
-| --- | --- |
-| [Calculadora Web](https://github.com/gabreeugm/CalculadoraWeb) | Projeto web de estudo |
-| [Gerador de Senhas](https://github.com/gabreeugm/GeradorDeSenha) | Geração de senhas personalizadas |
-| [Landing Page](https://github.com/gabreeugm/LandingPage) | Estudo de estrutura e estilização web |
-
-A maior parte das soluções corporativas em que trabalho é privada. Neste perfil, compartilho projetos pessoais, estudos e experimentos.
-
-## GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gabreeugm&show_icons=true&theme=merko&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabreeugm&layout=compact&theme=merko&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas">
-</p>
+Grande parte dos projetos corporativos em que atuo é privada. Aqui compartilho estudos, projetos pessoais e experimentos.
 
 ---
 
 <p align="center">
-  <em>Gosto de transformar problemas do dia a dia em soluções simples, integradas e úteis.</em>
+  <em>Perfil em constante evolução — novas missões e aprendizados serão adicionados ao longo do caminho.</em>
 </p>
